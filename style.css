@@ -1,0 +1,49 @@
+<style>
+  body {
+    font-family: Arial;
+    background: #f0f4ff;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+  }
+
+  form {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  }
+
+  input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+
+  button {
+    background: #4a6cf7;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .error {
+    color: red;
+    font-size: 12px;
+  }
+  select option:disabled{
+  background:#1a1035;
+  color:#c4a9ff;
+  font-weight:700;
+}
+select option{
+  background:#1a1035;
+  color:#fff;
+}
+</style>
